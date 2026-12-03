@@ -1,0 +1,161 @@
+fecha,turno,equipo,tipo,causa,duracion_min
+2026-05-04,A,Etiquetadora,Falla,Falta de pegamento,11.7
+2026-05-04,B,Llenadora,Falla,Atasco en estrella de entrada,11.1
+2026-05-04,B,Llenadora,Falla,Válvula de llenado con fuga,14.9
+2026-05-05,A,Línea,Planificada,Limpieza CIP,45.0
+2026-05-05,A,Tapadora,Falla,Torque de cabezal desajustado,8.3
+2026-05-05,A,Paletizadora,Falla,Falla de sensor de presencia,19.2
+2026-05-05,B,Línea,Planificada,Limpieza CIP,45.0
+2026-05-05,B,Llenadora,Falla,Nivel de llenado fuera de rango,31.0
+2026-05-05,C,Tapadora,Falla,Atasco en alimentador de tapas,33.7
+2026-05-05,C,Etiquetadora,Falla,Sensor de etiqueta sucio,32.1
+2026-05-05,C,Etiquetadora,Falla,Falta de pegamento,12.9
+2026-05-05,C,Paletizadora,Falla,Falla de sensor de presencia,34.8
+2026-05-06,A,Línea,Planificada,Limpieza CIP,45.0
+2026-05-06,A,Etiquetadora,Falla,Sensor de etiqueta sucio,17.8
+2026-05-06,A,Paletizadora,Falla,Falla de sensor de presencia,38.0
+2026-05-06,B,Etiquetadora,Falla,Falta de pegamento,14.4
+2026-05-06,C,Línea,Planificada,Cambio de formato,60.0
+2026-05-07,A,Etiquetadora,Falla,Falta de pegamento,14.5
+2026-05-07,A,Paletizadora,Falla,Falla de sensor de presencia,26.7
+2026-05-07,B,Línea,Planificada,Cambio de formato,60.0
+2026-05-07,B,Tapadora,Falla,Torque de cabezal desajustado,15.3
+2026-05-07,B,Paletizadora,Falla,Falla de sensor de presencia,17.6
+2026-05-08,A,Etiquetadora,Falla,Rollo mal tensado,29.2
+2026-05-08,A,Transportador,Falla,Disparo térmico del motorreductor,9.6
+2026-05-08,A,Paletizadora,Falla,Error de patrón de capa,32.4
+2026-05-08,B,Línea,Planificada,Limpieza CIP,45.0
+2026-05-08,B,Línea,Planificada,Mantenimiento preventivo,90.0
+2026-05-08,C,Transportador,Falla,Botellas caídas en curva,5.2
+2026-05-08,C,Transportador,Falla,Botellas caídas en curva,7.2
+2026-05-09,A,Tapadora,Falla,Atasco en alimentador de tapas,16.6
+2026-05-09,B,Llenadora,Falla,Válvula de llenado con fuga,33.5
+2026-05-09,B,Paletizadora,Falla,Error de patrón de capa,17.0
+2026-05-09,C,Línea,Planificada,Cambio de formato,60.0
+2026-05-09,C,Llenadora,Falla,Nivel de llenado fuera de rango,19.8
+2026-05-10,A,Línea,Planificada,Mantenimiento preventivo,90.0
+2026-05-10,B,Línea,Planificada,Limpieza CIP,45.0
+2026-05-10,B,Etiquetadora,Falla,Rollo mal tensado,35.5
+2026-05-10,C,Línea,Planificada,Cambio de formato,60.0
+2026-05-11,A,Línea,Planificada,Limpieza CIP,45.0
+2026-05-11,A,Tapadora,Falla,Torque de cabezal desajustado,19.0
+2026-05-11,A,Tapadora,Falla,Torque de cabezal desajustado,15.9
+2026-05-11,A,Etiquetadora,Falla,Rollo mal tensado,19.8
+2026-05-11,B,Etiquetadora,Falla,Sensor de etiqueta sucio,15.8
+2026-05-11,B,Etiquetadora,Falla,Falta de pegamento,13.3
+2026-05-11,C,Línea,Planificada,Limpieza CIP,45.0
+2026-05-12,A,Línea,Planificada,Cambio de formato,60.0
+2026-05-13,A,Transportador,Falla,Disparo térmico del motorreductor,17.1
+2026-05-13,A,Transportador,Falla,Botellas caídas en curva,5.1
+2026-05-13,A,Paletizadora,Falla,Falla de sensor de presencia,108.2
+2026-05-13,B,Llenadora,Falla,Atasco en estrella de entrada,48.8
+2026-05-13,B,Etiquetadora,Falla,Sensor de etiqueta sucio,14.0
+2026-05-13,B,Paletizadora,Falla,Falla de sensor de presencia,52.1
+2026-05-13,C,Línea,Planificada,Limpieza CIP,45.0
+2026-05-13,C,Etiquetadora,Falla,Rollo mal tensado,8.2
+2026-05-14,B,Paletizadora,Falla,Falla de sensor de presencia,34.1
+2026-05-14,C,Llenadora,Falla,Nivel de llenado fuera de rango,28.0
+2026-05-14,C,Transportador,Falla,Banda floja,8.1
+2026-05-15,A,Etiquetadora,Falla,Sensor de etiqueta sucio,9.5
+2026-05-15,B,Línea,Planificada,Cambio de formato,60.0
+2026-05-15,B,Llenadora,Falla,Nivel de llenado fuera de rango,19.3
+2026-05-15,C,Transportador,Falla,Botellas caídas en curva,12.3
+2026-05-15,C,Transportador,Falla,Botellas caídas en curva,7.1
+2026-05-16,A,Llenadora,Falla,Nivel de llenado fuera de rango,23.4
+2026-05-16,B,Línea,Planificada,Cambio de formato,60.0
+2026-05-16,B,Llenadora,Falla,Válvula de llenado con fuga,18.1
+2026-05-16,C,Llenadora,Falla,Nivel de llenado fuera de rango,27.1
+2026-05-16,C,Transportador,Falla,Botellas caídas en curva,11.4
+2026-05-17,B,Transportador,Falla,Botellas caídas en curva,12.6
+2026-05-17,C,Línea,Planificada,Limpieza CIP,45.0
+2026-05-18,A,Línea,Planificada,Mantenimiento preventivo,90.0
+2026-05-18,A,Etiquetadora,Falla,Falta de pegamento,16.9
+2026-05-18,B,Transportador,Falla,Botellas caídas en curva,11.4
+2026-05-19,A,Línea,Planificada,Limpieza CIP,45.0
+2026-05-19,A,Llenadora,Falla,Válvula de llenado con fuga,32.7
+2026-05-19,A,Transportador,Falla,Botellas caídas en curva,10.1
+2026-05-19,A,Paletizadora,Falla,Atasco de pallet,34.7
+2026-05-19,B,Línea,Planificada,Cambio de formato,60.0
+2026-05-19,B,Llenadora,Falla,Válvula de llenado con fuga,32.6
+2026-05-19,C,Etiquetadora,Falla,Sensor de etiqueta sucio,22.2
+2026-05-20,B,Llenadora,Falla,Nivel de llenado fuera de rango,29.0
+2026-05-20,B,Transportador,Falla,Disparo térmico del motorreductor,9.6
+2026-05-20,C,Línea,Planificada,Limpieza CIP,45.0
+2026-05-20,C,Transportador,Falla,Botellas caídas en curva,5.9
+2026-05-21,A,Línea,Planificada,Limpieza CIP,45.0
+2026-05-21,A,Línea,Planificada,Cambio de formato,60.0
+2026-05-21,A,Llenadora,Falla,Nivel de llenado fuera de rango,16.8
+2026-05-21,C,Etiquetadora,Falla,Sensor de etiqueta sucio,10.5
+2026-05-21,C,Etiquetadora,Falla,Falta de pegamento,13.6
+2026-05-22,A,Línea,Planificada,Cambio de formato,60.0
+2026-05-22,A,Etiquetadora,Falla,Sensor de etiqueta sucio,26.1
+2026-05-22,A,Transportador,Falla,Botellas caídas en curva,7.7
+2026-05-22,C,Línea,Planificada,Limpieza CIP,45.0
+2026-05-23,A,Llenadora,Falla,Atasco en estrella de entrada,27.0
+2026-05-23,A,Paletizadora,Falla,Atasco de pallet,40.1
+2026-05-23,B,Línea,Planificada,Cambio de formato,60.0
+2026-05-23,B,Transportador,Falla,Disparo térmico del motorreductor,24.1
+2026-05-23,C,Llenadora,Falla,Atasco en estrella de entrada,20.2
+2026-05-23,C,Etiquetadora,Falla,Sensor de etiqueta sucio,10.3
+2026-05-23,C,Etiquetadora,Falla,Falta de pegamento,8.2
+2026-05-23,C,Transportador,Falla,Botellas caídas en curva,11.7
+2026-05-24,A,Línea,Planificada,Cambio de formato,60.0
+2026-05-24,A,Línea,Planificada,Mantenimiento preventivo,90.0
+2026-05-24,B,Línea,Planificada,Limpieza CIP,45.0
+2026-05-24,C,Línea,Planificada,Cambio de formato,60.0
+2026-05-25,A,Línea,Planificada,Limpieza CIP,45.0
+2026-05-25,A,Etiquetadora,Falla,Rollo mal tensado,7.3
+2026-05-25,A,Transportador,Falla,Botellas caídas en curva,4.9
+2026-05-25,B,Línea,Planificada,Limpieza CIP,45.0
+2026-05-25,B,Línea,Planificada,Cambio de formato,60.0
+2026-05-25,C,Línea,Planificada,Limpieza CIP,45.0
+2026-05-25,C,Línea,Planificada,Mantenimiento preventivo,90.0
+2026-05-25,C,Tapadora,Falla,Torque de cabezal desajustado,21.2
+2026-05-26,A,Línea,Planificada,Cambio de formato,60.0
+2026-05-26,A,Llenadora,Falla,Nivel de llenado fuera de rango,79.9
+2026-05-26,B,Transportador,Falla,Botellas caídas en curva,18.6
+2026-05-26,C,Línea,Planificada,Limpieza CIP,45.0
+2026-05-26,C,Línea,Planificada,Cambio de formato,60.0
+2026-05-26,C,Llenadora,Falla,Atasco en estrella de entrada,25.1
+2026-05-27,A,Etiquetadora,Falla,Sensor de etiqueta sucio,11.6
+2026-05-27,A,Transportador,Falla,Botellas caídas en curva,12.9
+2026-05-27,B,Línea,Planificada,Cambio de formato,60.0
+2026-05-27,C,Línea,Planificada,Limpieza CIP,45.0
+2026-05-27,C,Tapadora,Falla,Atasco en alimentador de tapas,25.7
+2026-05-28,A,Etiquetadora,Falla,Sensor de etiqueta sucio,46.7
+2026-05-28,A,Etiquetadora,Falla,Sensor de etiqueta sucio,22.5
+2026-05-28,B,Línea,Planificada,Cambio de formato,60.0
+2026-05-28,C,Llenadora,Falla,Válvula de llenado con fuga,17.8
+2026-05-28,C,Etiquetadora,Falla,Rollo mal tensado,25.0
+2026-05-28,C,Etiquetadora,Falla,Rollo mal tensado,25.3
+2026-05-29,A,Línea,Planificada,Limpieza CIP,45.0
+2026-05-29,A,Línea,Planificada,Cambio de formato,60.0
+2026-05-29,B,Línea,Planificada,Limpieza CIP,45.0
+2026-05-29,B,Llenadora,Falla,Atasco en estrella de entrada,20.1
+2026-05-29,B,Tapadora,Falla,Atasco en alimentador de tapas,18.5
+2026-05-29,C,Línea,Planificada,Limpieza CIP,45.0
+2026-05-29,C,Línea,Planificada,Mantenimiento preventivo,90.0
+2026-05-30,A,Paletizadora,Falla,Falla de sensor de presencia,21.5
+2026-05-30,B,Transportador,Falla,Banda floja,6.0
+2026-05-30,C,Transportador,Falla,Disparo térmico del motorreductor,5.5
+2026-05-30,C,Transportador,Falla,Botellas caídas en curva,3.9
+2026-05-31,A,Llenadora,Falla,Nivel de llenado fuera de rango,17.4
+2026-05-31,A,Transportador,Falla,Disparo térmico del motorreductor,10.5
+2026-05-31,B,Línea,Planificada,Cambio de formato,60.0
+2026-05-31,C,Línea,Planificada,Cambio de formato,60.0
+2026-05-31,C,Llenadora,Falla,Atasco en estrella de entrada,98.2
+2026-05-31,C,Tapadora,Falla,Torque de cabezal desajustado,16.2
+2026-05-31,C,Etiquetadora,Falla,Rollo mal tensado,21.8
+2026-06-01,A,Línea,Planificada,Cambio de formato,60.0
+2026-06-01,B,Línea,Planificada,Limpieza CIP,45.0
+2026-06-01,C,Llenadora,Falla,Nivel de llenado fuera de rango,14.3
+2026-06-01,C,Etiquetadora,Falla,Sensor de etiqueta sucio,11.6
+2026-06-02,A,Línea,Planificada,Limpieza CIP,45.0
+2026-06-02,A,Línea,Planificada,Mantenimiento preventivo,90.0
+2026-06-02,A,Llenadora,Falla,Válvula de llenado con fuga,29.4
+2026-06-02,A,Llenadora,Falla,Nivel de llenado fuera de rango,18.3
+2026-06-02,A,Transportador,Falla,Botellas caídas en curva,8.0
+2026-06-02,B,Transportador,Falla,Botellas caídas en curva,26.9
+2026-06-02,C,Etiquetadora,Falla,Rollo mal tensado,16.8
+2026-06-02,C,Etiquetadora,Falla,Falta de pegamento,23.5
+2026-06-02,C,Transportador,Falla,Botellas caídas en curva,21.2

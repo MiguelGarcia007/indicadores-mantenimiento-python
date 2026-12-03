@@ -1,0 +1,15 @@
+motivo,minutos,acumulado_%
+Paletizadora: Falla de sensor de presencia,352.2,15.4
+Llenadora: Nivel de llenado fuera de rango,324.3,29.6
+Etiquetadora: Sensor de etiqueta sucio,250.7,40.6
+Llenadora: Atasco en estrella de entrada,250.5,51.6
+Transportador: Botellas caídas en curva,204.1,60.5
+Etiquetadora: Rollo mal tensado,188.9,68.8
+Llenadora: Válvula de llenado con fuga,179.0,76.6
+Etiquetadora: Falta de pegamento,129.0,82.3
+Tapadora: Torque de cabezal desajustado,95.9,86.5
+Tapadora: Atasco en alimentador de tapas,94.5,90.6
+Transportador: Disparo térmico del motorreductor,76.4,93.9
+Paletizadora: Atasco de pallet,74.8,97.2
+Paletizadora: Error de patrón de capa,49.4,99.4
+Transportador: Banda floja,14.1,100.0
